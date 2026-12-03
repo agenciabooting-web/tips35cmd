@@ -18,52 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 02/12 01:00.</p>
+Atualizado em 03/12 19:07.</p>
 
 <article class="card agendado">
-  <header><span class="hora">01/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>SEU WINDOWS TÁ ATUALIZADO MESMO?</h2>
-  <textarea id="l0" readonly rows="7">Seu Windows tá atualizado mesmo? Esse comando mostra a data da última atualização de verdade 🔒
-
-As 5 atualizações mais recentes:
-powershell &quot;Get-HotFix | sort InstalledOn -desc | select -first 5 HotFixID,Description,InstalledOn&quot;
-
-Abrir o histórico do Windows Update:
-start ms-settings:windowsupdate-history
-
-A Microsoft solta correções de segurança toda segunda terça-feira do mês. Se a mais nova tem meses, algo travou.
-
-✅ Os comandos só leem, não mudam nada. Para atualizar, use o próprio Windows Update.
-
-💬 Qual problema o seu PC tem? Comenta que eu faço o vídeo.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #seguranca</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">01/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>SUA PLACA DE VÍDEO TÁ ESQUENTANDO?</h2>
-  <textarea id="l1" readonly rows="7">Seu FPS cai depois de meia hora de jogo? Pode ser a placa de vídeo esquentando 🔥
-
-Temperatura e uso da placa (NVIDIA):
-nvidia-smi --query-gpu=temperature.gpu,utilization.gpu --format=csv
-
-O limite em que a placa corta a velocidade:
-nvidia-smi -q -d TEMPERATURE
-
-AMD ou Intel: Gerenciador de Tarefas &gt; Desempenho &gt; GPU.
-
-✅ Os comandos só leem, não mudam nada. Em jogo pesado, até uns 80 °C é normal; perto do limite, limpe a poeira e melhore a ventilação.
-
-💬 Qual problema o seu PC tem? Comenta que eu faço o vídeo.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #placadevideo</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">02/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>INTERNET NO CABO TÁ LENTA?</h2>
-  <textarea id="l2" readonly rows="7">Paga 300 mega e no cabo não passa de 100? Pode ser o próprio cabo 🔌
+  <textarea id="l0" readonly rows="7">Paga 300 mega e no cabo não passa de 100? Pode ser o próprio cabo 🔌
 
 Velocidade em que a placa de rede conectou:
 powershell &quot;Get-NetAdapter | select Name,Status,LinkSpeed&quot;
@@ -78,12 +38,12 @@ O certo é 1 Gbps. Se aparece 100 Mbps, troque o cabo por um Cat5e ou Cat6 e tes
 💬 Qual problema o seu PC tem? Comenta que eu faço o vídeo.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #internet</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">02/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>TEM ALGUÉM NA SUA REDE?</h2>
-  <textarea id="l3" readonly rows="7">Tem alguém usando o seu Wi-Fi? Um comando mostra os aparelhos que o PC já viu na rede 📡
+  <textarea id="l1" readonly rows="7">Tem alguém usando o seu Wi-Fi? Um comando mostra os aparelhos que o PC já viu na rede 📡
 
 Lista os aparelhos da sua rede:
 arp -a
@@ -95,12 +55,12 @@ O que termina em .1 é o roteador. O de ff-ff-ff-ff-ff-ff não é aparelho. Apar
 💬 Quantos aparelhos apareceram aí?
 
 #cmd #windows #wifi #internet #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>QUEM FALA COM A INTERNET NO SEU PC?</h2>
-  <textarea id="l4" readonly rows="7">Quais programas do seu PC estão falando com a internet agora? 🕵️
+  <textarea id="l2" readonly rows="7">Quais programas do seu PC estão falando com a internet agora? 🕵️
 
 Conexões abertas e o número do programa (PID):
 netstat -ano
@@ -115,12 +75,12 @@ ESTABLISHED = conectado agora. Achou um nome estranho? Pesquise o nome antes de 
 💬 Qual programa você achou conectado que não esperava?
 
 #cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l4', this)">Copiar legenda</button>
+  <button onclick="copiar('l2', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>A BATERIA DO NOTEBOOK TÁ MORRENDO?</h2>
-  <textarea id="l5" readonly rows="7">A bateria do notebook dura cada vez menos? O Windows tem um relatório escondido 🔋
+  <textarea id="l3" readonly rows="7">A bateria do notebook dura cada vez menos? O Windows tem um relatório escondido 🔋
 
 Cria o relatório na sua pasta de usuário:
 powercfg /batteryreport
@@ -132,12 +92,12 @@ Abra o battery-report.html e compare DESIGN CAPACITY (de fábrica) com FULL CHAR
 💬 Quanto deu a bateria do seu?
 
 #cmd #windows #notebook #bateria #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l5', this)">Copiar legenda</button>
+  <button onclick="copiar('l3', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">04/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>SEU PC TÁ TRAVANDO DO NADA?</h2>
-  <textarea id="l6" readonly rows="7">Seu PC trava ou reinicia do nada? O Windows anota cada erro num diário escondido 🕵️
+  <textarea id="l4" readonly rows="7">Seu PC trava ou reinicia do nada? O Windows anota cada erro num diário escondido 🕵️
 
 Os 3 erros mais recentes do sistema:
 powershell &quot;Get-WinEvent -FilterHashtable @{LogName=&#x27;System&#x27;;Level=1,2} -MaxEvents 3 | fl Id,ProviderName,TimeCreated&quot;
@@ -152,12 +112,12 @@ Erro 41 (Kernel-Power) = o PC desligou sem o desligamento normal. Erro 7 (disk) 
 💬 Qual problema o seu PC tem? Comenta que eu faço o vídeo.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #telaazul</textarea>
-  <button onclick="copiar('l6', this)">Copiar legenda</button>
+  <button onclick="copiar('l4', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">04/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>TEM ALGUÉM NO SEU PC?</h2>
-  <textarea id="l7" readonly rows="7">Tem alguém conectado no seu PC? 🕵️
+  <textarea id="l5" readonly rows="7">Tem alguém conectado no seu PC? 🕵️
 
 Conexões abertas agora:
 netstat -ano | findstr ESTABLISHED
@@ -172,12 +132,12 @@ Alerta: porta estranha + nome imitando o Windows + pasta solta na AppData.
 💬 Já achou um programa conectado que não reconhecia?
 
 #cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l7', this)">Copiar legenda</button>
+  <button onclick="copiar('l5', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">05/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>O QUE LIGA SOZINHO COM O SEU PC?</h2>
-  <textarea id="l8" readonly rows="7">O que liga sozinho junto com o seu PC? 🔍
+  <textarea id="l6" readonly rows="7">O que liga sozinho junto com o seu PC? 🔍
 
 Tudo que inicia com o Windows (PowerShell):
 Get-CimInstance Win32_StartupCommand | select Name, Command
@@ -192,12 +152,12 @@ Para desligar: Ctrl+Shift+Esc &gt; Aplicativos de inicialização &gt; Desabilit
 💬 Qual programa liga com o seu PC sem precisar?
 
 #cmd #windows #powershell #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l8', this)">Copiar legenda</button>
+  <button onclick="copiar('l6', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">05/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>TEM UMA CONTA ESTRANHA NO SEU PC?</h2>
-  <textarea id="l9" readonly rows="7">Tem uma conta estranha no seu PC? 👤
+  <textarea id="l7" readonly rows="7">Tem uma conta estranha no seu PC? 👤
 
 Listar as contas (só leitura):
 net user
@@ -214,12 +174,12 @@ Desativar (admin): net user NOME /active:no | desfazer: /active:yes
 💬 Quantas contas apareceram no seu?
 
 #cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l9', this)">Copiar legenda</button>
+  <button onclick="copiar('l7', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">06/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>APERTA F7 NO CMD</h2>
-  <textarea id="l10" readonly rows="7">Aperta F7 no CMD ⌨️
+  <textarea id="l8" readonly rows="7">Aperta F7 no CMD ⌨️
 
 F7: lista do histórico
 F3: repete o último comando
@@ -235,12 +195,12 @@ Sem F7? doskey /history
 💬 Qual desses você não conhecia?
 
 #cmd #windows #atalhos #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l10', this)">Copiar legenda</button>
+  <button onclick="copiar('l8', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">06/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>COPIA DO CMD SEM O MOUSE</h2>
-  <textarea id="l11" readonly rows="7">Copia do CMD sem o mouse 📋
+  <textarea id="l9" readonly rows="7">Copia do CMD sem o mouse 📋
 
 Manda a saída para o Ctrl+V:
 hostname | clip
@@ -256,6 +216,46 @@ Acrescenta no fim: comando &gt;&gt; lista.txt
 💬 Qual comando você vai copiar primeiro?
 
 #cmd #windows #truques #pcgamer #dicasdepc #tips35cmd</textarea>
+  <button onclick="copiar('l9', this)">Copiar legenda</button>
+</article>
+<article class="card agendado">
+  <header><span class="hora">07/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <h2>ABRE TUDO COM UM COMANDO</h2>
+  <textarea id="l10" readonly rows="7">Abre tudo com um comando 🚀
+
+Abre a pasta atual: start .
+Abre uma configuração: start ms-settings:windowsupdate
+Abre vários: start steam://open/main &amp;&amp; start discord://
+
+Cria o seu comando:
+doskey jogo=start steam://open/main $T start discord://
+depois é só digitar: jogo
+
+✅ Some ao fechar a janela.
+
+💬 Qual programa você abriria primeiro?
+
+#cmd #windows #truques #pcgamer #dicasdepc #tips35cmd</textarea>
+  <button onclick="copiar('l10', this)">Copiar legenda</button>
+</article>
+<article class="card pronto">
+  <header><span class="hora">07/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <h2>SEU DISCO C TÁ CHEIO?</h2>
+  <textarea id="l11" readonly rows="7">Seu disco C tá sempre cheio e você nem sabe do quê? 💾
+
+Espaço livre de cada disco (coluna SizeRemaining):
+powershell Get-Volume
+
+O que ocupa o C, separado por tipo:
+start ms-settings:storagesense
+
+Com menos de 10% livre, o Windows fica lento e atualização falha.
+
+✅ Os comandos só mostram, não apagam nada. Você escolhe o que limpar.
+
+💬 Quantos GB livres tem o seu C? Comenta aí.
+
+#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #armazenamento</textarea>
   <button onclick="copiar('l11', this)">Copiar legenda</button>
 </article>
 </main>
