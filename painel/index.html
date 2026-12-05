@@ -18,49 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 04/12 21:08.</p>
+Atualizado em 05/12 01:00.</p>
 
 <article class="card agendado">
-  <header><span class="hora">03/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>QUEM FALA COM A INTERNET NO SEU PC?</h2>
-  <textarea id="l0" readonly rows="7">Quais programas do seu PC estão falando com a internet agora? 🕵️
-
-Conexões abertas e o número do programa (PID):
-netstat -ano
-
-Descobrir qual programa é aquele PID:
-tasklist /fi &quot;PID eq 9184&quot;
-
-ESTABLISHED = conectado agora. Achou um nome estranho? Pesquise o nome antes de fechar.
-
-✅ Os comandos só leem, não mudam nada.
-
-💬 Qual programa você achou conectado que não esperava?
-
-#cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">03/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>A BATERIA DO NOTEBOOK TÁ MORRENDO?</h2>
-  <textarea id="l1" readonly rows="7">A bateria do notebook dura cada vez menos? O Windows tem um relatório escondido 🔋
-
-Cria o relatório na sua pasta de usuário:
-powercfg /batteryreport
-
-Abra o battery-report.html e compare DESIGN CAPACITY (de fábrica) com FULL CHARGE CAPACITY (hoje). Abaixo de 70%, pense em trocar.
-
-✅ Só cria um arquivo; para desfazer, apague o battery-report.html.
-
-💬 Quanto deu a bateria do seu?
-
-#cmd #windows #notebook #bateria #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">04/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>SEU PC TÁ TRAVANDO DO NADA?</h2>
-  <textarea id="l2" readonly rows="7">Seu PC trava ou reinicia do nada? O Windows anota cada erro num diário escondido 🕵️
+  <textarea id="l0" readonly rows="7">Seu PC trava ou reinicia do nada? O Windows anota cada erro num diário escondido 🕵️
 
 Os 3 erros mais recentes do sistema:
 powershell &quot;Get-WinEvent -FilterHashtable @{LogName=&#x27;System&#x27;;Level=1,2} -MaxEvents 3 | fl Id,ProviderName,TimeCreated&quot;
@@ -75,12 +38,12 @@ Erro 41 (Kernel-Power) = o PC desligou sem o desligamento normal. Erro 7 (disk) 
 💬 Qual problema o seu PC tem? Comenta que eu faço o vídeo.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #telaazul</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">04/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>TEM ALGUÉM NO SEU PC?</h2>
-  <textarea id="l3" readonly rows="7">Tem alguém conectado no seu PC? 🕵️
+  <textarea id="l1" readonly rows="7">Tem alguém conectado no seu PC? 🕵️
 
 Conexões abertas agora:
 netstat -ano | findstr ESTABLISHED
@@ -95,12 +58,12 @@ Alerta: porta estranha + nome imitando o Windows + pasta solta na AppData.
 💬 Já achou um programa conectado que não reconhecia?
 
 #cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>O QUE LIGA SOZINHO COM O SEU PC?</h2>
-  <textarea id="l4" readonly rows="7">O que liga sozinho junto com o seu PC? 🔍
+  <textarea id="l2" readonly rows="7">O que liga sozinho junto com o seu PC? 🔍
 
 Tudo que inicia com o Windows (PowerShell):
 Get-CimInstance Win32_StartupCommand | select Name, Command
@@ -115,12 +78,12 @@ Para desligar: Ctrl+Shift+Esc &gt; Aplicativos de inicialização &gt; Desabilit
 💬 Qual programa liga com o seu PC sem precisar?
 
 #cmd #windows #powershell #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l4', this)">Copiar legenda</button>
+  <button onclick="copiar('l2', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>TEM UMA CONTA ESTRANHA NO SEU PC?</h2>
-  <textarea id="l5" readonly rows="7">Tem uma conta estranha no seu PC? 👤
+  <textarea id="l3" readonly rows="7">Tem uma conta estranha no seu PC? 👤
 
 Listar as contas (só leitura):
 net user
@@ -137,12 +100,12 @@ Desativar (admin): net user NOME /active:no | desfazer: /active:yes
 💬 Quantas contas apareceram no seu?
 
 #cmd #windows #seguranca #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l5', this)">Copiar legenda</button>
+  <button onclick="copiar('l3', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">06/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>APERTA F7 NO CMD</h2>
-  <textarea id="l6" readonly rows="7">Aperta F7 no CMD ⌨️
+  <textarea id="l4" readonly rows="7">Aperta F7 no CMD ⌨️
 
 F7: lista do histórico
 F3: repete o último comando
@@ -158,12 +121,12 @@ Sem F7? doskey /history
 💬 Qual desses você não conhecia?
 
 #cmd #windows #atalhos #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l6', this)">Copiar legenda</button>
+  <button onclick="copiar('l4', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">06/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>COPIA DO CMD SEM O MOUSE</h2>
-  <textarea id="l7" readonly rows="7">Copia do CMD sem o mouse 📋
+  <textarea id="l5" readonly rows="7">Copia do CMD sem o mouse 📋
 
 Manda a saída para o Ctrl+V:
 hostname | clip
@@ -179,12 +142,12 @@ Acrescenta no fim: comando &gt;&gt; lista.txt
 💬 Qual comando você vai copiar primeiro?
 
 #cmd #windows #truques #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l7', this)">Copiar legenda</button>
+  <button onclick="copiar('l5', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">07/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>ABRE TUDO COM UM COMANDO</h2>
-  <textarea id="l8" readonly rows="7">Abre tudo com um comando 🚀
+  <textarea id="l6" readonly rows="7">Abre tudo com um comando 🚀
 
 Abre a pasta atual: start .
 Abre uma configuração: start ms-settings:windowsupdate
@@ -199,12 +162,12 @@ depois é só digitar: jogo
 💬 Qual programa você abriria primeiro?
 
 #cmd #windows #truques #pcgamer #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l8', this)">Copiar legenda</button>
+  <button onclick="copiar('l6', this)">Copiar legenda</button>
 </article>
 <article class="card pronto">
   <header><span class="hora">07/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SEU DISCO C TÁ CHEIO?</h2>
-  <textarea id="l9" readonly rows="7">Seu disco C tá sempre cheio e você nem sabe do quê? 💾
+  <textarea id="l7" readonly rows="7">Seu disco C tá sempre cheio e você nem sabe do quê? 💾
 
 Espaço livre de cada disco (coluna SizeRemaining):
 powershell Get-Volume
@@ -219,12 +182,12 @@ Com menos de 10% livre, o Windows fica lento e atualização falha.
 💬 Quantos GB livres tem o seu C? Comenta aí.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #armazenamento</textarea>
-  <button onclick="copiar('l9', this)">Copiar legenda</button>
+  <button onclick="copiar('l7', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
   <header><span class="hora">08/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>SEU WI-FI CAI TODA HORA?</h2>
-  <textarea id="l10" readonly rows="7">Seu Wi-Fi cai toda hora e ninguém acredita? O Windows guarda um relatório de cada queda 📶
+  <textarea id="l8" readonly rows="7">Seu Wi-Fi cai toda hora e ninguém acredita? O Windows guarda um relatório de cada queda 📶
 
 No CMD como administrador:
 netsh wlan show wlanreport
@@ -237,12 +200,12 @@ Motivo no ponto de acesso = problema no roteador. No PC = atualize o driver do W
 💬 Quantas quedas apareceram no seu? Comenta aí.
 
 #cmd #windows #wifi #internet #dicasdepc #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l10', this)">Copiar legenda</button>
+  <button onclick="copiar('l8', this)">Copiar legenda</button>
 </article>
 <article class="card pronto">
   <header><span class="hora">08/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SEU JOGO FECHA SEM AVISO?</h2>
-  <textarea id="l11" readonly rows="7">Seu jogo fecha sozinho ou dá erro de memória? Pode ser o arquivo de paginação no limite 🎮
+  <textarea id="l9" readonly rows="7">Seu jogo fecha sozinho ou dá erro de memória? Pode ser o arquivo de paginação no limite 🎮
 
 Tamanho e uso da paginação (em MB):
 powershell Get-CimInstance Win32_PageFileUsage
@@ -255,6 +218,43 @@ Feche programas antes de jogar, deixe espaço livre no C e mantenha a paginaçã
 💬 Qual jogo fecha sozinho aí? Comenta.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #memoriaram</textarea>
+  <button onclick="copiar('l9', this)">Copiar legenda</button>
+</article>
+<article class="card pendente">
+  <header><span class="hora">09/12 · 12:00</span><span class="estado">⏳ na fila</span></header>
+  <h2>JOGO PESADO NO NOTEBOOK GAMER?</h2>
+  <textarea id="l10" readonly rows="7">Notebook gamer rodando o jogo travando? Ele pode estar usando a placa de vídeo fraca 🎮
+
+Ver as placas de vídeo do PC:
+powershell &quot;Get-CimInstance Win32_VideoController | select Name&quot;
+
+Escolher a placa forte para o jogo:
+start ms-settings:display-advancedgraphics
+→ escolha o jogo → Opções → Alto desempenho
+
+↩️ Para desfazer: na mesma tela, escolha &quot;Deixar o Windows decidir&quot;. O primeiro comando só lê.
+
+💬 Qual jogo trava no seu notebook? Comenta.
+
+#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #notebookgamer</textarea>
+  <button onclick="copiar('l10', this)">Copiar legenda</button>
+</article>
+<article class="card pendente">
+  <header><span class="hora">09/12 · 18:00</span><span class="estado">⏳ na fila</span></header>
+  <h2>SEU PC TÁ COM VÍRUS?</h2>
+  <textarea id="l11" readonly rows="7">PC estranho e medo de vírus? Antes de baixar qualquer coisa, use o Defender que já vem no Windows 🛡️
+
+Ver se o antivírus está ligado:
+powershell &quot;Get-MpComputerStatus | select AntivirusEnabled,RealTimeProtectionEnabled&quot;
+
+Verificação rápida (CMD como administrador):
+&quot;%ProgramFiles%\Windows Defender\MpCmdRun.exe&quot; -Scan -ScanType 1
+
+✅ Os comandos só verificam: não desligam nada e não apagam arquivos.
+
+💬 O que o seu PC faz de estranho? Comenta.
+
+#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #antivirus</textarea>
   <button onclick="copiar('l11', this)">Copiar legenda</button>
 </article>
 </main>
