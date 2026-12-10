@@ -18,48 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 09/12 01:00.</p>
+Atualizado em 10/12 20:30.</p>
 
 <article class="card agendado">
-  <header><span class="hora">08/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>SEU WI-FI CAI TODA HORA?</h2>
-  <textarea id="l0" readonly rows="7">Seu Wi-Fi cai toda hora e ninguém acredita? O Windows guarda um relatório de cada queda 📶
-
-No CMD como administrador:
-netsh wlan show wlanreport
-
-Abra o wlan-report-latest.html que ele indicar: cada marca vermelha é uma queda, com o horário e o motivo.
-Motivo no ponto de acesso = problema no roteador. No PC = atualize o driver do Wi-Fi.
-
-✅ O comando só lê o histórico e cria o relatório. Não muda nada.
-
-💬 Quantas quedas apareceram no seu? Comenta aí.
-
-#cmd #windows #wifi #internet #dicasdepc #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">08/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>SEU JOGO FECHA SEM AVISO?</h2>
-  <textarea id="l1" readonly rows="7">Seu jogo fecha sozinho ou dá erro de memória? Pode ser o arquivo de paginação no limite 🎮
-
-Tamanho e uso da paginação (em MB):
-powershell Get-CimInstance Win32_PageFileUsage
-
-PeakUsage perto de AllocatedBaseSize = a memória acabou.
-Feche programas antes de jogar, deixe espaço livre no C e mantenha a paginação &quot;gerenciada pelo sistema&quot;. Nunca desligue a paginação.
-
-✅ O comando só lê, não muda nada.
-
-💬 Qual jogo fecha sozinho aí? Comenta.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #memoriaram</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
-<article class="card agendado">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">09/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>JOGO PESADO NO NOTEBOOK GAMER?</h2>
-  <textarea id="l2" readonly rows="7">Notebook gamer rodando o jogo travando? Ele pode estar usando a placa de vídeo fraca 🎮
+  <textarea id="l0" readonly rows="7">Notebook gamer rodando o jogo travando? Ele pode estar usando a placa de vídeo fraca 🎮
 
 Ver as placas de vídeo do PC:
 powershell &quot;Get-CimInstance Win32_VideoController | select Name&quot;
@@ -73,12 +37,12 @@ start ms-settings:display-advancedgraphics
 💬 Qual jogo trava no seu notebook? Comenta.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #notebookgamer</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">09/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>SEU PC TÁ COM VÍRUS?</h2>
-  <textarea id="l3" readonly rows="7">PC estranho e medo de vírus? Antes de baixar qualquer coisa, use o Defender que já vem no Windows 🛡️
+  <textarea id="l1" readonly rows="7">PC estranho e medo de vírus? Antes de baixar qualquer coisa, use o Defender que já vem no Windows 🛡️
 
 Ver se o antivírus está ligado:
 powershell &quot;Get-MpComputerStatus | select AntivirusEnabled,RealTimeProtectionEnabled&quot;
@@ -91,12 +55,12 @@ Verificação rápida (CMD como administrador):
 💬 O que o seu PC faz de estranho? Comenta.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #antivirus</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>PING ALTO SÓ NO SEU JOGO?</h2>
-  <textarea id="l4" readonly rows="7">Seu ping sobe do nada no meio da partida? Pode ser outro programa usando a sua internet escondido 🎮
+  <textarea id="l2" readonly rows="7">Seu ping sobe do nada no meio da partida? Pode ser outro programa usando a sua internet escondido 🎮
 
 No CMD como administrador, cada conexão e o programa dono dela:
 netstat -b
@@ -111,12 +75,12 @@ Pause a sincronização (OneDrive, Steam, navegador) antes de jogar. Depois é s
 💬 Qual programa apareceu aí no meio do seu jogo? Comenta.
 
 #cmd #windows #ping #fpsboost #pcgamer #tips35cmd #internet</textarea>
-  <button onclick="copiar('l4', this)">Copiar legenda</button>
+  <button onclick="copiar('l2', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>SEU PC LIGA SOZINHO DE NOITE?</h2>
-  <textarea id="l5" readonly rows="7">Seu PC liga sozinho de madrugada? O Windows sabe quem acordou ele 🌙
+  <textarea id="l3" readonly rows="7">Seu PC liga sozinho de madrugada? O Windows sabe quem acordou ele 🌙
 
 Quem acordou o PC da última vez:
 powercfg /lastwake
@@ -131,12 +95,12 @@ Foi o mouse? Gerenciador de Dispositivos &gt; mouse &gt; Propriedades &gt; Geren
 💬 O que acordou o seu PC? Comenta aí.
 
 #cmd #windows #dicasdepc #pcgamer #tips35cmd #curiosidades</textarea>
-  <button onclick="copiar('l5', this)">Copiar legenda</button>
+  <button onclick="copiar('l3', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">11/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>ROUBARAM SEU NOTEBOOK. E AGORA?</h2>
-  <textarea id="l6" readonly rows="7">Se roubarem o seu notebook, o ladrão consegue ler os seus arquivos? Depende do BitLocker 🔐
+  <textarea id="l4" readonly rows="7">Se roubarem o seu notebook, o ladrão consegue ler os seus arquivos? Depende do BitLocker 🔐
 
 No CMD como administrador:
 manage-bde -status C:
@@ -150,12 +114,12 @@ Se estiver ligado, guarde a chave de recuperação: account.microsoft.com &gt; D
 💬 O seu tava protegido? Comenta aí.
 
 #cmd #windows #seguranca #notebook #dicasdepc #tips35cmd</textarea>
-  <button onclick="copiar('l6', this)">Copiar legenda</button>
+  <button onclick="copiar('l4', this)">Copiar legenda</button>
 </article>
 <article class="card agendado">
-  <header><span class="hora">11/12 · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
+  <header><span class="hora">Amanhã · 18:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
   <h2>WINDOWS UPDATE TRAVADO EM 0%?</h2>
-  <textarea id="l7" readonly rows="7">Windows Update parado em 0% e não sai do lugar? Reinicie só o serviço 🔄
+  <textarea id="l5" readonly rows="7">Windows Update parado em 0% e não sai do lugar? Reinicie só o serviço 🔄
 
 No CMD como administrador:
 net stop wuauserv
@@ -171,7 +135,7 @@ start ms-settings:troubleshoot
 💬 Seu Update já travou quanto tempo? Comenta aí.
 
 #cmd #windows #windowsupdate #dicasdepc #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l7', this)">Copiar legenda</button>
+  <button onclick="copiar('l5', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
