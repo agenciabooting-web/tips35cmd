@@ -18,27 +18,53 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 14/12 01:00.</p>
+Atualizado em 15/12 01:08.</p>
 
-<article class="card agendado">
-  <header><span class="hora">13/12 · 16:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>ALGUÉM USOU SUA CÂMERA?</h2>
-  <textarea id="l0" readonly rows="7">Alguém pode ter ligado a sua câmera sem você ver 👀
+<article class="card pronto">
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <h2>JOGO TRAVANDO? OLHA O SEU DISCO</h2>
+  <textarea id="l0" readonly rows="7">Jogo travando mesmo com placa de vídeo boa? Pode ser o disco em 100% 🎮
 
-Descubra em 10 segundos. No CMD:
-start ms-settings:privacy-webcam
+1️⃣ Qual disco você tem (SSD ou HDD):
+powershell &quot;Get-PhysicalDisk | ft MediaType,Size&quot;
 
-Desça até &quot;Atividade recente&quot;: aparece cada app que usou a câmera, com dia e hora.
+2️⃣ Quem está usando o disco agora:
+resmon
+(aba Disco, clique na coluna Total)
 
-🎤 Bônus, microfone:
-start ms-settings:privacy-microphone
+🚀 Bônus: na Steam, Propriedades &gt; Arquivos instalados &gt; mover o jogo para o SSD.
 
-✅ Nada é apagado. Desligou a chave de um app? É só ligar de novo.
+✅ Os comandos só mostram, não mudam nada.
 
-💬 Qual app apareceu na sua lista? Comenta aí que eu te digo se é normal.
+💬 Seu jogo está no SSD ou no HDD? Comenta aí.
 
-#cmd #windows #seguranca #privacidade #dicasdepc #tips35cmd</textarea>
+#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #ssd</textarea>
   <button onclick="copiar('l0', this)">Copiar legenda</button>
+</article>
+<article class="card pronto">
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <h2>SEU PC ENTRA NO WI-FI ERRADO?</h2>
+  <textarea id="l1" readonly rows="7">Seu PC entra sozinho no Wi-Fi errado? Dá pra resolver sem apagar a rede 📶
+
+No CMD como administrador:
+
+1️⃣ Ver as redes salvas:
+netsh wlan show profiles
+
+2️⃣ Desligar a conexão automática da rede que atrapalha:
+netsh wlan set profileparameter name=&quot;NOME&quot; connectionmode=manual
+
+↩️ Para desfazer: o mesmo comando com connectionmode=auto
+
+Bônus, ver a rede e o sinal de agora:
+netsh wlan show interfaces
+
+✅ A senha continua salva.
+
+💬 Quantas redes apareceram na sua lista? Comenta aí.
+
+#cmd #windows #dicasdepc #wifi #internet #pcgamer #tips35cmd</textarea>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
