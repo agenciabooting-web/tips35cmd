@@ -18,10 +18,10 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 15/12 01:08.</p>
+Atualizado em 16/12 01:08.</p>
 
 <article class="card pronto">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">15/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>JOGO TRAVANDO? OLHA O SEU DISCO</h2>
   <textarea id="l0" readonly rows="7">Jogo travando mesmo com placa de vídeo boa? Pode ser o disco em 100% 🎮
 
@@ -42,7 +42,7 @@ resmon
   <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card pronto">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">15/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SEU PC ENTRA NO WI-FI ERRADO?</h2>
   <textarea id="l1" readonly rows="7">Seu PC entra sozinho no Wi-Fi errado? Dá pra resolver sem apagar a rede 📶
 
@@ -65,6 +65,50 @@ netsh wlan show interfaces
 
 #cmd #windows #dicasdepc #wifi #internet #pcgamer #tips35cmd</textarea>
   <button onclick="copiar('l1', this)">Copiar legenda</button>
+</article>
+<article class="card pronto">
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <h2>FPS BAIXO SÓ NO NOTEBOOK?</h2>
+  <textarea id="l2" readonly rows="7">FPS baixo só no notebook? Pode ser o plano de energia segurando o processador 🎮🔋
+
+No CMD:
+
+1️⃣ Ver o plano ativo:
+powercfg /getactivescheme
+
+2️⃣ Voltar para o Equilibrado:
+powercfg /setactive SCHEME_BALANCED
+
+Bônus, escolher &quot;Melhor desempenho&quot;:
+start ms-settings:powersleep
+
+🔌 Jogue com o carregador na tomada: na bateria o notebook corta desempenho.
+↩️ Para desfazer: powercfg /setactive SCHEME_MAX (economia de energia)
+
+💬 Qual plano apareceu no seu? Comenta aí.
+
+#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #notebookgamer</textarea>
+  <button onclick="copiar('l2', this)">Copiar legenda</button>
+</article>
+<article class="card pronto">
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <h2>DEU TELA AZUL? DESCUBRA O MOTIVO</h2>
+  <textarea id="l3" readonly rows="7">Deu tela azul e o PC reiniciou antes de você ler? O Windows anotou o motivo 💙💻
+
+No CMD:
+powershell &quot;Get-WinEvent -FilterHashtable @{LogName=&#x27;System&#x27;;Id=1001} -MaxEvents 3 | fl TimeCreated,Message&quot;
+
+👉 O código depois de &quot;A verificação de erro foi&quot; é o motivo. Pesquise ele com o modelo do seu PC.
+
+Bônus (CMD como administrador), ver as telas azuis guardadas:
+dir C:\Windows\Minidump
+
+✅ Só leitura: não muda nada. Não apague os arquivos .dmp, eles ajudam no diagnóstico.
+
+💬 Qual código apareceu no seu? Comenta aí.
+
+#cmd #windows #dicasdepc #telaazul #pcgamer #tips35cmd</textarea>
+  <button onclick="copiar('l3', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
