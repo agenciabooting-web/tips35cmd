@@ -18,58 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 16/12 01:08.</p>
+Atualizado em 17/12 01:00.</p>
 
 <article class="card pronto">
-  <header><span class="hora">15/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>JOGO TRAVANDO? OLHA O SEU DISCO</h2>
-  <textarea id="l0" readonly rows="7">Jogo travando mesmo com placa de vídeo boa? Pode ser o disco em 100% 🎮
-
-1️⃣ Qual disco você tem (SSD ou HDD):
-powershell &quot;Get-PhysicalDisk | ft MediaType,Size&quot;
-
-2️⃣ Quem está usando o disco agora:
-resmon
-(aba Disco, clique na coluna Total)
-
-🚀 Bônus: na Steam, Propriedades &gt; Arquivos instalados &gt; mover o jogo para o SSD.
-
-✅ Os comandos só mostram, não mudam nada.
-
-💬 Seu jogo está no SSD ou no HDD? Comenta aí.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #ssd</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card pronto">
-  <header><span class="hora">15/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>SEU PC ENTRA NO WI-FI ERRADO?</h2>
-  <textarea id="l1" readonly rows="7">Seu PC entra sozinho no Wi-Fi errado? Dá pra resolver sem apagar a rede 📶
-
-No CMD como administrador:
-
-1️⃣ Ver as redes salvas:
-netsh wlan show profiles
-
-2️⃣ Desligar a conexão automática da rede que atrapalha:
-netsh wlan set profileparameter name=&quot;NOME&quot; connectionmode=manual
-
-↩️ Para desfazer: o mesmo comando com connectionmode=auto
-
-Bônus, ver a rede e o sinal de agora:
-netsh wlan show interfaces
-
-✅ A senha continua salva.
-
-💬 Quantas redes apareceram na sua lista? Comenta aí.
-
-#cmd #windows #dicasdepc #wifi #internet #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
-<article class="card pronto">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">16/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>FPS BAIXO SÓ NO NOTEBOOK?</h2>
-  <textarea id="l2" readonly rows="7">FPS baixo só no notebook? Pode ser o plano de energia segurando o processador 🎮🔋
+  <textarea id="l0" readonly rows="7">FPS baixo só no notebook? Pode ser o plano de energia segurando o processador 🎮🔋
 
 No CMD:
 
@@ -88,12 +42,12 @@ start ms-settings:powersleep
 💬 Qual plano apareceu no seu? Comenta aí.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #notebookgamer</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card pronto">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">16/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>DEU TELA AZUL? DESCUBRA O MOTIVO</h2>
-  <textarea id="l3" readonly rows="7">Deu tela azul e o PC reiniciou antes de você ler? O Windows anotou o motivo 💙💻
+  <textarea id="l1" readonly rows="7">Deu tela azul e o PC reiniciou antes de você ler? O Windows anotou o motivo 💙💻
 
 No CMD:
 powershell &quot;Get-WinEvent -FilterHashtable @{LogName=&#x27;System&#x27;;Id=1001} -MaxEvents 3 | fl TimeCreated,Message&quot;
@@ -108,7 +62,7 @@ dir C:\Windows\Minidump
 💬 Qual código apareceu no seu? Comenta aí.
 
 #cmd #windows #dicasdepc #telaazul #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
