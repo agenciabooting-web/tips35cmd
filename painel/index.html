@@ -18,32 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 20/12 01:05.</p>
+Atualizado em 21/12 01:08.</p>
 
-<article class="card agendado">
-  <header><span class="hora">19/12 · 12:00</span><span class="estado">🗓️ agendado no TikTok</span></header>
-  <h2>DEU TELA AZUL? DESCUBRA O MOTIVO</h2>
-  <textarea id="l0" readonly rows="7">Deu tela azul e o PC reiniciou antes de você ler? O Windows anotou o motivo 💙💻
-
-No CMD:
-powershell &quot;Get-WinEvent -FilterHashtable @{LogName=&#x27;System&#x27;;Id=1001} -MaxEvents 3 | fl TimeCreated,Message&quot;
-
-👉 O código depois de &quot;A verificação de erro foi&quot; é o motivo. Pesquise ele com o modelo do seu PC.
-
-Bônus (CMD como administrador), ver as telas azuis guardadas:
-dir C:\Windows\Minidump
-
-✅ Só leitura: não muda nada. Não apague os arquivos .dmp, eles ajudam no diagnóstico.
-
-💬 Qual código apareceu no seu? Comenta aí.
-
-#cmd #windows #dicasdepc #telaazul #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
 <article class="card pronto">
-  <header><span class="hora">Amanhã · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>FONE OU MICROFONE SUMIU NO JOGO?</h2>
-  <textarea id="l1" readonly rows="7">Fone ou microfone sumiu no meio do jogo? Veja se o Windows ainda está enxergando ele 🎧🎮
+  <textarea id="l0" readonly rows="7">Fone ou microfone sumiu no meio do jogo? Veja se o Windows ainda está enxergando ele 🎧🎮
 
 No CMD:
 powershell &quot;Get-PnpDevice -Class AudioEndpoint | select Status,FriendlyName&quot;
@@ -62,12 +42,12 @@ start ms-settings:privacy-microphone
 💬 O seu apareceu OK ou Unknown? Comenta aí.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #headset</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
-<article class="card pendente">
-  <header><span class="hora">Amanhã · 18:00</span><span class="estado">⏳ na fila</span></header>
+<article class="card pronto">
+  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SUAS PASTAS ESTÃO ABERTAS NA REDE?</h2>
-  <textarea id="l2" readonly rows="7">Será que alguém no seu Wi-Fi consegue abrir as suas pastas? Confira em 10 segundos 📂👀
+  <textarea id="l1" readonly rows="7">Será que alguém no seu Wi-Fi consegue abrir as suas pastas? Confira em 10 segundos 📂👀
 
 No CMD:
 net share
@@ -84,12 +64,12 @@ powershell &quot;Get-NetConnectionProfile | select Name,NetworkCategory&quot;
 💬 Apareceu alguma pasta que você não esperava? Comenta aí.
 
 #cmd #windows #dicasdepc #seguranca #wifi #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
-<article class="card pendente">
-  <header><span class="hora">22/12 · 12:00</span><span class="estado">⏳ na fila</span></header>
+<article class="card pronto">
+  <header><span class="hora">Amanhã · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SEU CONTROLE CAI NO MEIO DO JOGO?</h2>
-  <textarea id="l3" readonly rows="7">Seu controle desconecta no meio do jogo? Descubra se a culpa é dele ou do PC 🎮
+  <textarea id="l2" readonly rows="7">Seu controle desconecta no meio do jogo? Descubra se a culpa é dele ou do PC 🎮
 
 Testar os botões, no CMD:
 start joy.cpl
@@ -109,12 +89,12 @@ Configurações USB &gt; Suspensão seletiva USB &gt; Desabilitado (em alguns no
 💬 O seu controle é com fio ou sem fio? Comenta aí.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #controle</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l2', this)">Copiar legenda</button>
 </article>
 <article class="card pendente">
-  <header><span class="hora">22/12 · 18:00</span><span class="estado">⏳ na fila</span></header>
+  <header><span class="hora">Amanhã · 18:00</span><span class="estado">⏳ na fila</span></header>
   <h2>O SITE NÃO ABRE SÓ NO SEU PC?</h2>
-  <textarea id="l4" readonly rows="7">O site abre no celular, mas no seu PC não? Descubra de quem é a culpa 🌐
+  <textarea id="l3" readonly rows="7">O site abre no celular, mas no seu PC não? Descubra de quem é a culpa 🌐
 
 No CMD (troque example.com pelo site):
 powershell &quot;Test-NetConnection example.com -Port 443&quot;
@@ -130,7 +110,7 @@ ipconfig /flushdns
 💬 No seu deu True ou False? Comenta aí.
 
 #cmd #windows #dicasdepc #internet #wifi #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l4', this)">Copiar legenda</button>
+  <button onclick="copiar('l3', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
