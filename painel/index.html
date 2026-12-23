@@ -18,58 +18,12 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 22/12 01:04.</p>
+Atualizado em 23/12 01:00.</p>
 
 <article class="card pronto">
-  <header><span class="hora">21/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>FONE OU MICROFONE SUMIU NO JOGO?</h2>
-  <textarea id="l0" readonly rows="7">Fone ou microfone sumiu no meio do jogo? Veja se o Windows ainda está enxergando ele 🎧🎮
-
-No CMD:
-powershell &quot;Get-PnpDevice -Class AudioEndpoint | select Status,FriendlyName&quot;
-
-✅ OK = o Windows está vendo o aparelho
-⚠️ Unknown = já foi usado, mas não está conectado agora (confira o cabo e a porta USB)
-
-Escolher o fone e o microfone certos:
-start ms-settings:sound
-
-Bônus, liberar o microfone para os aplicativos:
-start ms-settings:privacy-microphone
-
-↩️ O primeiro comando só lê. O que você mudar nas telas, desfaz no mesmo lugar.
-
-💬 O seu apareceu OK ou Unknown? Comenta aí.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #headset</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card pronto">
-  <header><span class="hora">21/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>SUAS PASTAS ESTÃO ABERTAS NA REDE?</h2>
-  <textarea id="l1" readonly rows="7">Será que alguém no seu Wi-Fi consegue abrir as suas pastas? Confira em 10 segundos 📂👀
-
-No CMD:
-net share
-
-✅ C$, IPC$ e ADMIN$ são do próprio Windows
-⚠️ O resto são pastas que o seu PC compartilha na rede
-
-Para fechar: botão direito na pasta &gt; Propriedades &gt; Compartilhamento &gt; Compartilhamento Avançado &gt; desmarque a caixinha. Nada é apagado.
-↩️ Para voltar: marque de novo.
-
-Bônus, sua rede está como pública ou privada?
-powershell &quot;Get-NetConnectionProfile | select Name,NetworkCategory&quot;
-
-💬 Apareceu alguma pasta que você não esperava? Comenta aí.
-
-#cmd #windows #dicasdepc #seguranca #wifi #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
-<article class="card pronto">
-  <header><span class="hora">Hoje · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">22/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>SEU CONTROLE CAI NO MEIO DO JOGO?</h2>
-  <textarea id="l2" readonly rows="7">Seu controle desconecta no meio do jogo? Descubra se a culpa é dele ou do PC 🎮
+  <textarea id="l0" readonly rows="7">Seu controle desconecta no meio do jogo? Descubra se a culpa é dele ou do PC 🎮
 
 Testar os botões, no CMD:
 start joy.cpl
@@ -89,12 +43,12 @@ Configurações USB &gt; Suspensão seletiva USB &gt; Desabilitado (em alguns no
 💬 O seu controle é com fio ou sem fio? Comenta aí.
 
 #cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #controle</textarea>
-  <button onclick="copiar('l2', this)">Copiar legenda</button>
+  <button onclick="copiar('l0', this)">Copiar legenda</button>
 </article>
 <article class="card pronto">
-  <header><span class="hora">Hoje · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
+  <header><span class="hora">22/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
   <h2>O SITE NÃO ABRE SÓ NO SEU PC?</h2>
-  <textarea id="l3" readonly rows="7">O site abre no celular, mas no seu PC não? Descubra de quem é a culpa 🌐
+  <textarea id="l1" readonly rows="7">O site abre no celular, mas no seu PC não? Descubra de quem é a culpa 🌐
 
 No CMD (troque example.com pelo site):
 powershell &quot;Test-NetConnection example.com -Port 443&quot;
@@ -110,7 +64,7 @@ ipconfig /flushdns
 💬 No seu deu True ou False? Comenta aí.
 
 #cmd #windows #dicasdepc #internet #wifi #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l3', this)">Copiar legenda</button>
+  <button onclick="copiar('l1', this)">Copiar legenda</button>
 </article>
 </main>
 <script>
