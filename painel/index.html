@@ -18,54 +18,8 @@ button { width:100%; margin-top:10px; padding:14px; border:0; border-radius:10px
 </style></head><body><main>
 <h1>Painel de postagem @tips35cmd</h1>
 <p class="sub">Quando chegar a notificação do TikTok: abra o rascunho, toque em <b>Copiar legenda</b> aqui, cole e publique.
-Atualizado em 23/12 01:00.</p>
-
-<article class="card pronto">
-  <header><span class="hora">22/12 · 12:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>SEU CONTROLE CAI NO MEIO DO JOGO?</h2>
-  <textarea id="l0" readonly rows="7">Seu controle desconecta no meio do jogo? Descubra se a culpa é dele ou do PC 🎮
-
-Testar os botões, no CMD:
-start joy.cpl
-
-Ver se o Windows reconhece o controle:
-powershell &quot;Get-PnpDevice -PresentOnly | ? FriendlyName -match &#x27;jogo|game|xbox&#x27; | select Status,FriendlyName&quot;
-
-✅ OK = o Windows reconheceu
-⚠️ Não apareceu nada = troque o cabo e a porta USB (tem cabo que só carrega)
-
-Bônus, se ele cai do nada:
-control powercfg.cpl,,3
-Configurações USB &gt; Suspensão seletiva USB &gt; Desabilitado (em alguns notebooks essa opção não aparece)
-
-↩️ Para voltar: habilite de novo no mesmo lugar. Os outros comandos não mudam nada.
-
-💬 O seu controle é com fio ou sem fio? Comenta aí.
-
-#cmd #windows #dicasdepc #fpsboost #pcgamer #tips35cmd #controle</textarea>
-  <button onclick="copiar('l0', this)">Copiar legenda</button>
-</article>
-<article class="card pronto">
-  <header><span class="hora">22/12 · 18:00</span><span class="estado">✅ vídeo pronto</span></header>
-  <h2>O SITE NÃO ABRE SÓ NO SEU PC?</h2>
-  <textarea id="l1" readonly rows="7">O site abre no celular, mas no seu PC não? Descubra de quem é a culpa 🌐
-
-No CMD (troque example.com pelo site):
-powershell &quot;Test-NetConnection example.com -Port 443&quot;
-
-✅ True = o site respondeu; teste uma janela anônima e as extensões do navegador
-⚠️ False = o seu PC não chegou no site (rede, bloqueio ou site fora do ar)
-
-Bônus, se aparecer erro de &quot;Name resolution&quot;:
-ipconfig /flushdns
-
-↩️ O teste só lê. O flushdns só limpa o cache, e o Windows monta de novo sozinho.
-
-💬 No seu deu True ou False? Comenta aí.
-
-#cmd #windows #dicasdepc #internet #wifi #pcgamer #tips35cmd</textarea>
-  <button onclick="copiar('l1', this)">Copiar legenda</button>
-</article>
+Atualizado em 24/12 01:00.</p>
+<p>Nenhum vídeo na agenda.</p>
 </main>
 <script>
 function copiar(id, b) {
